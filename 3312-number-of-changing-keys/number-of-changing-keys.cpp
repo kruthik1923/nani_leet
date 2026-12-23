@@ -1,16 +1,12 @@
 class Solution {
 public:
     int countKeyChanges(string s) {
-        int count=0;
-        for(int i=0;i+1<s.length();i++){
-            int p=int(s[i]);
-            if(p==int(s[i+1]) || p==32+int(s[i+1]) || p==int(s[i+1])-32){
-                continue;
-            }
-            else{
-                count++;
+        int c = 0;
+        for (int i=1; i<s.length();i++) {
+            if (tolower(s[i])!=tolower(s[i-1])) {
+                c++;
             }
         }
-        return count;
+        return c;
     }
 };
