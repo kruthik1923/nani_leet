@@ -26,6 +26,7 @@ public:
             temp=temp->next;
             i++;
         }
+        v.clear();
         return head;
     }
 };
